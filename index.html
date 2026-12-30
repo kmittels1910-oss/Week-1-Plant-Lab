@@ -217,4 +217,4 @@ let x='BIO 106 Lab 1 response record\n\nCounts: Control pot 2 = '+L.c1+'; Low po
 for(const [id,t] of QS)x+=t+'\n  '+(L.ans[id]||'')+'\n';for(const [id,t] of Q4)x+=t+': '+TN.map((n,i)=>n+' '+(L.ans[id+'_'+i]||'')).join(', ')+'\n';x+='\nExit questions\n';for(const [id,t,p] of EX)if(id!='e0')x+=t+' ['+p+' pt]\n  '+(L.ans[id]||'')+'\n';
 const r=$('rv');r.hidden=false;r.innerHTML='<button class="s" id="rx">Close</button><h2>Review my submission</h2><p class="m">Copy this into your lab document. Submit the document and your Excel workbook in Canvas. Nothing has been submitted by this page.</p><textarea readonly id="rt"></textarea>';$('rt').value=x;$('rx').onclick=()=>r.hidden=true};
 qs();ck();table();
-</script></body></html>
+</script></body></html> 
